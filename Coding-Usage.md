@@ -45,3 +45,7 @@ Getting your current coins amount:
 ```
 acc.coins_amount()
 ```
+Getting a new SFTP Password:
+```
+acc.sftp_pass()
+```
