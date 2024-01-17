@@ -11,35 +11,37 @@ console.log('Your Auth ID:', token);
 Generally define the next line in your code:
 ```
 from bot_hosting_wrapper import *
-auth_key = "your_authorization_key"
+auth_id= "your_authorization_key"
+acc = Account(auth_id)
+serv = Server(auth_id)
 ```
 ### Servers Information
 Show all Servers and some Information about them:
 ```
-show_servers(auth_key)
+serv.show()
 ```
 ### Specific Server Information
 View general information about a Server:
 ```
 
-get_server_info(auth_key)
+serv.get_info()
 ```
 Change your server's Coding Language:
 ```
-change_language(auth_key)
+serv.change_language()
 //Optionally like this (already including the new coding language)
 //change_language(auth_id, language="example") //options: java, python, nodejs, lua, deno, nodemon
 ```
 ### Account Information
 Getting genuine Account Information:
 ```
-account.about_account(auth_key)
+acc.about()
 ```
 Checking if AUTH ID is valid:
 ```
-account.id_check(auth_key)
+acc.id_check()
 ```
 Getting your current coins amount:
 ```
-account.coins_amount(auth_key)
+acc.coins_amount()
 ```
