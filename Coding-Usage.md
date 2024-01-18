@@ -23,7 +23,6 @@ serv.show()
 ### Specific Server Information
 View general information about a Server:
 ```
-
 serv.get_info()
 ```
 Change your server's Coding Language:
