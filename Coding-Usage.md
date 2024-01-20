@@ -28,9 +28,14 @@ serv.get_info()
 Change your server's Coding Language:
 ```
 serv.change_language()
-//Optionally like this (already including the new coding language)
-//change_language(auth_id, language="example") //options: java, python, nodejs, lua, deno, nodemon
+#Optionally like this (already including the new coding language)
+#change_language(auth_id, language="example") //options: java, python, nodejs, lua, deno, nodemon
 ```
+Delete a certain server:
+```
+serv.delete()
+#Optionally like this (already including server id)
+#serv.delete("12345")
 ### Account Information
 Getting genuine Account Information:
 ```
