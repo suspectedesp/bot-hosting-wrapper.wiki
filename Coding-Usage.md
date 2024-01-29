@@ -36,6 +36,7 @@ Delete a certain server:
 serv.delete()
 #Optionally like this (already including server id)
 #serv.delete("12345")
+```
 ### Account Information
 Getting genuine Account Information:
 ```
