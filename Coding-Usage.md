@@ -59,3 +59,11 @@ To begin using the bot hosting wrapper, follow these steps:
    ```python
    acc.sftp_pass()
    ```
+   Get the time until you can claim again:
+   ```python
+   acc.claimable()
+   ```
+   Returns:            return {
+                "claimable": data["claimable"],
+                "timeLeft": data["timeLeft"]
+            }
