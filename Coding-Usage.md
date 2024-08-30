@@ -107,7 +107,7 @@ To get your API Key:
    Retrieve the directory contents:
    ```python
    directory_contents = panel.get_directory(server_id="your_server_id", directory="/path/to/directory") 
-   # path is optional
+   # directory is optional ; default is home/container
    print(directory_contents)
    ```
 
