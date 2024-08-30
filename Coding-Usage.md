@@ -104,6 +104,14 @@ To get your API Key:
    print(f"Name by Identifier: {name_by_identifier}")
    ```
 
+   Get the server's identifier:
+   ```python
+   identifier_by_uuid = panel.get_server_identifier(uuid="your_server_uuid")
+   print(f"Identifier by UUID: {identifier_by_uuid}")
+   identifier_by_name = panel.get_server_identifier(identifier="your_server_name")
+   print(f"Identifier by Name: {identifier_by_name}")
+   ```
+
    Retrieve the directory contents:
    ```python
    directory_contents = panel.get_directory(server_id="your_server_id", directory="/path/to/directory") 
