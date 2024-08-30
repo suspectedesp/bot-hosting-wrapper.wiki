@@ -23,7 +23,7 @@ To begin using the bot hosting wrapper, follow these steps:
    panel = Panel(api_key)
    ```
 
-## 3. ** How to use ** 
+## 3. **How to use:** 
 ### Server Specific Usage
    View Specific Server Information:
    ```python
