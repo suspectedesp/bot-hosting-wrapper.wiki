@@ -2,7 +2,8 @@
 
 To begin using the bot hosting wrapper, follow these steps:
 
-## 1. **Retrieve Your Authorization Key:**
+## 1. **Retrieve Your Authorization/API Key:**
+To get your Auth Key:
    - Log in to your account on [bot-hosting.net](https://bot-hosting.net/panel/).
    - Open your browser's console (usually by pressing F12 or Control + Shift + I).
    - Navigate to the 'Console' tab.
@@ -11,6 +12,13 @@ To begin using the bot hosting wrapper, follow these steps:
      var token = localStorage.getItem('token');
      console.log('Your Auth ID:', token);
      ```
+   - This will will print your auth id to the console in apostrophes
+
+To get your API Key:
+   - Go to the [Account API Panel](https://control.bot-hosting.net/account/api).
+   - Create a new API Key
+   - Allow either all IP's or only the ip of the device/server/etc. where you are using the api wrapper
+   - After you're done, click on create and copy it
 
 ## 2. **Initialize the Wrapper:**
    Import the necessary modules and define your authorization key:
@@ -109,3 +117,6 @@ To begin using the bot hosting wrapper, follow these steps:
        server_list = panel.get_serverlist(page=page)
        print(f"Page {page}:", server_list)
    ```
+
+## 4. **Known issues:** 
+The panel's api has a ratelimit of 240 requests per minute
