@@ -15,11 +15,14 @@ To begin using the bot hosting wrapper, follow these steps:
 ## 2. **Initialize the Wrapper:**
    Import the necessary modules and define your authorization key:
    ```python
-   from bot_hosting_wrapper import Account, Server
+   from bot_hosting_wrapper import Account, Server, Panel
    auth_id = "your_authorization_key"
+   api_key = "your_api_key"
    acc = Account(auth_id)
    serv = Server(auth_id)
+   panel = Panel(api_key)
    ```
+
 ## 3. ** How to use ** 
 ### Server Specific Usage
    View Specific Server Information:
@@ -59,6 +62,7 @@ To begin using the bot hosting wrapper, follow these steps:
    ```python
    acc.sftp_pass()
    ```
+
    Get the time until you can claim again:
    ```python
    acc.claimable()
@@ -67,3 +71,41 @@ To begin using the bot hosting wrapper, follow these steps:
                 "claimable": data["claimable"],
                 "timeLeft": data["timeLeft"]
             }
+
+### Panel
+
+   Get a list of all servers:
+   ```python
+   server_list = panel.get_serverlist()
+   print(server_list)
+   ```
+
+   Get the server's uuid:
+   ```python
+   uuid_by_identifier = panel.get_server_uuid(identifier="your_server_identifier")
+   print(f"UUID by Identifier: {uuid_by_identifier}")
+   uuid_by_name = panel.get_server_uuid(name="your_server_name")
+   print(f"UUID by Name: {uuid_by_name}")
+   ```
+
+   Get the server's name:
+   ```python
+   name_by_uuid = panel.get_server_name(uuid="your_server_uuid")
+   print(f"Name by UUID: {name_by_uuid}")
+   name_by_identifier = panel.get_server_name(identifier="your_server_identifier")
+   print(f"Name by Identifier: {name_by_identifier}")
+   ```
+
+   Retrieve the directory contents:
+   ```python
+   directory_contents = panel.get_directory(server_id="your_server_id", directory="/path/to/directory") 
+   # path is optional
+   print(directory_contents)
+   ```
+
+   Iterating through multiple pages of the serverlist:
+   ```python
+   for page in range(1, 5):  # Example: iterate through the first 4 pages
+       server_list = panel.get_serverlist(page=page)
+       print(f"Page {page}:", server_list)
+   ```
