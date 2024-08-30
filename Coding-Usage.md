@@ -119,4 +119,7 @@ To get your API Key:
    ```
 
 ## 4. **Known issues:** 
-The panel's api has a ratelimit of 240 requests per minute
+Panel Issues:
+   - The panel's api has a ratelimit of 240 requests per minute
+   - It is pretty new, so things might now work like you expect them to
+   - At the moment it rather lacks functionality
