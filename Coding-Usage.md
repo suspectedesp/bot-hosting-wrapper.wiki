@@ -21,7 +21,7 @@ To get your API Key:
    - After you're done, click on create and copy it
 
 ## 2. **Initialize the Wrapper:**
-   Import the necessary modules and define your authorization key:
+   Import the necessary modules and define your authorization/api key:
    ```python
    from bot_hosting_wrapper import Account, Server, Panel
    auth_id = "your_authorization_key"
