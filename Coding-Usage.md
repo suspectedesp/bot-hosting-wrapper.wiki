@@ -1,4 +1,5 @@
 # **Getting Started**
+For your information: This is just a really basic implementation of those things :)
 
 To begin using the bot hosting wrapper, follow these steps:
 
