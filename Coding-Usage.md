@@ -127,8 +127,41 @@ To get your API Key:
        print(f"Page {page}:", server_list)
    ```
 
+   Check client permissions:
+   ```python
+   permissions = panel.check_permissions()
+   print(permissions)
+   ```
+
+   Check Account Info:
+   ```python
+   info = panel.check_account()
+   print(info)
+   ```
+
+   Get 2fa TOTP code:
+   ```python
+   totp = panel.get_2fa_code()
+   print(totp)
+   ```
+
+   Enable 2fa
+   ```python
+   two_factor = panel.enable_2fa(totp_code)
+   print(two_factor)
+   ```
+
+   Disable 2fa
+   ```python
+   # If you currently dont kno how to get hte password, check known issues
+   two_factor = panel.disable_2fa(password)
+   print(two-factor)
+   ```
+
+
 ## 4. **Known issues:** 
 Panel Issues:
    - The panel's api has a ratelimit of 240 requests per minute
    - It is pretty new, so things might now work like you expect them to
    - At the moment it rather lacks functionality
+   - Where to get the password from for changing mail and/or disabling 2fa
