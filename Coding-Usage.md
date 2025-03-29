@@ -157,11 +157,3 @@ To get your API Key:
    two_factor = panel.disable_2fa(password)
    print(two-factor)
    ```
-
-
-## 4. **Known issues:** 
-Panel Issues:
-   - The panel's api has a ratelimit of 240 requests per minute
-   - It is pretty new, so things might now work like you expect them to
-   - At the moment it rather lacks functionality
-   - Where to get the password from for changing mail and/or disabling 2fa
