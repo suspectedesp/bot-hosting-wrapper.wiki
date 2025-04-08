@@ -35,17 +35,6 @@ Args:
 
 <a id="about.Account.get_auth_id"></a>
 
-#### get\_auth\_id
-
-```python
-@staticmethod
-def get_auth_id() -> None
-```
-
-Prints a quick instruction on how to get the auth id
-Returns:
-    None
-
 <a id="about.Account.coins_amount"></a>
 
 #### coins\_amount
@@ -318,7 +307,13 @@ Every value inside of the dictionary is currently a string
 
 <a id="__init__.LOGGING_ENABLED"></a>
 
-#### LOGGING\_ENABLED
+#### get\_auth\_id
 
-You can later set this from your own program (e.g. bot_hosting_wrapper.LOGGING_ENABLED = True)
+```python
+@staticmethod
+def get_auth_id() -> None
+```
 
+Prints a quick instruction on how to get the auth id
+Returns:
+    None
