@@ -1,5 +1,7 @@
 # **Getting Started**
-For your information: This is just a really basic implementation of those things :)
+For your information: 
+- This is just a really basic implementation of those things :)
+- Additionally, this is not actively maintained nor a current priority, so stuff like async implementations aren't added here yet, please check the docs
 
 To begin using the bot hosting wrapper, follow these steps:
 
